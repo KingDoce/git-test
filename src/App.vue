@@ -5,5 +5,6 @@ import HelloWorld from './components/HelloWorld.vue'
 <template>
   <div>test1</div>
   <div>test2</div>
+  <div>test3</div>
   <HelloWorld />
 </template>
